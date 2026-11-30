@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Sai Charan Reddy 👋
 
-<!--
-**SaiCharanYellepeddy/SaiCharanYellepeddy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Aspiring Software Developer | Java Programmer
 
-Here are some ideas to get you started:
+I'm passionate about software development and continuously improving my programming and problem-solving skills. I enjoy learning new technologies and building projects that strengthen my technical knowledge.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+
+- **Programming Language:** Java
+- **Database:** SQL
+- **Web Technologies:** HTML, CSS
+
+## 🌐 Connect With Me
+
+- **LinkedIn:** [Sai Charan Reddy](https://www.linkedin.com/in/sai-charan-reddy-yellepeddy-411100285/)
+- **GitHub:** [SaiCharanYellepeddy](https://github.com/SaiCharanYellepeddy)
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SaiCharanYellepeddy&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SaiCharanYellepeddy&layout=compact&theme=tokyonight)
+
+---
+
+⭐ *Thanks for visiting my profile!*
