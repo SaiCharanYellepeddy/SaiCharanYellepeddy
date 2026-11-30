@@ -14,6 +14,7 @@ I'm passionate about software development and continuously improving my programm
 
 - **LinkedIn:** [Sai Charan Reddy](https://www.linkedin.com/in/sai-charan-reddy-yellepeddy-411100285/)
 - **GitHub:** [SaiCharanYellepeddy](https://github.com/SaiCharanYellepeddy)
+- **Live Portfolio:** [Visit My Portfolio](https://saicharanyellepeddy.github.io/)
 
 ## 📊 GitHub Statistics
 
